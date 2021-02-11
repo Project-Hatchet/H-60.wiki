@@ -2,6 +2,9 @@ Tools Needed
 
 Download [Arma 3 Tools](https://store.steampowered.com/app/233800/Arma_3_Tools/)
 
+Install Arma 3 Tools per the PMC [Editing Wiki](https://pmc.editing.wiki/doku.php?id=arma3:tools:installing-steam-arma-3-tools)
+
+
 ### Download Mikero tools
 1. [ArmA3p](https://mikero.bytex.digital/api/download?filename=ArmA3p.1.55.7.71.Installer.exe) 
 2. [DeOgg](https://mikero.bytex.digital/api/download?filename=DeOgg.1.04.7.95.Installer.exe) 
@@ -10,4 +13,5 @@ Download [Arma 3 Tools](https://store.steampowered.com/app/233800/Arma_3_Tools/)
 5. [ExtractPbo](https://mikero.bytex.digital/api/download?filename=ExtractPbo.2.26.7.79.Installer.exe) 
 6. [MakePbo](https://mikero.bytex.digital/api/download?filename=MakePbo.2.12.7.73.Installer.exe) 
 7. [pboProject](https://mikero.bytex.digital/api/download?filename=Rapify.1.85.7.71.Installer.exe) 
-8. [Rapify](https://mikero.bytex.digital/api/download?filename=Rapify.1.85.7.71.Installer.exe)            
+8. [Rapify](https://mikero.bytex.digital/api/download?filename=Rapify.1.85.7.71.Installer.exe) 
+9. [setPexample](https://mikero.bytex.digital/api/download?filename=setPexample.bat)           
