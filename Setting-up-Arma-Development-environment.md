@@ -1,8 +1,18 @@
-Tools Needed
+# Setting up the Pdrive
 
-Download [Arma 3 Tools](https://store.steampowered.com/app/233800/Arma_3_Tools/)
+If you want to actively develop to the code base, edit models or texture you will need to have a properly set up P drive.
+Failing to follow to set up your p drive may appear to work but there will be unforeseen consequences. 
+Do not not set up you Pdrive any other way. 
 
-Install Arma 3 Tools per the PMC [Editing Wiki](https://pmc.editing.wiki/doku.php?id=arma3:tools:installing-steam-arma-3-tools)
+> “The definition of insanity is doing the same thing over and over again and expecting different results.”
+
+## Tools Needed
+1.Arma 3
+2.Arma 3 Tools
+3.Mikero's Tools [About Tools](https://mikero.bytex.digital/)
+### Download [Arma 3 Tools](https://store.steampowered.com/app/233800/Arma_3_Tools/)
+
+### Install Arma 3 Tools per the PMC [Editing Wiki](https://pmc.editing.wiki/doku.php?id=arma3:tools:installing-steam-arma-3-tools)
 
 
 ### Download Mikero tools
